@@ -143,7 +143,7 @@
         <p class="glow-consent" id="glowConsent">By downloading, you agree to receive occasional emails from Belle &amp; Beau with tips and offers. Your email stays private, is never shared, and you can unsubscribe at any time.</p>
         <div class="glow-done" id="glowDone" role="status">
           <h2>It's yours ✨</h2>
-          <p>Thank you! Tap below to download The Glow Ritual. Pop page two on your fridge and tick off what you can.</p>
+          <p>Thank you! We've emailed The Glow Ritual to you, so check your inbox (and your spam folder, just in case). You can also download it right now below. Pop page two on your fridge and tick off what you can.</p>
           <a class="btn" href="downloads/The-Glow-Ritual.pdf" download>Download the guide</a>
         </div>
       </div>
@@ -164,6 +164,8 @@
       const data = Object.fromEntries(new FormData(form));
       if (data.website) return;
       data._subject = 'Glow Ritual download';
+      data._template = 'box';
+      data._autoresponse = "Hi" + (data.name ? " " + data.name : "") + ",\n\nThank you for signing up! Here is your free copy of The Glow Ritual:\n\nhttps://belleandbeauaesthetic.com/downloads/The-Glow-Ritual.pdf\n\nPop page two on your fridge and tick off what you can. These are general wellbeing tips, not medical advice. If you have a medical condition, please check with your GP first.\n\nWith love,\nNicki\nBelle & Beau Aesthetic\nbelleandbeauaesthetic.com";
       fetch('https://formsubmit.co/ajax/hello@belleandbeauaesthetic.com', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
