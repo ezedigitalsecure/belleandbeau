@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /portal.html
+Disallow: /downloads/
+Disallow: /media/
 
 Sitemap: https://belleandbeauaesthetic.com/sitemap.xml
