@@ -90,7 +90,24 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
   }
 
+  function treatmentsMenu() {
+    document.querySelectorAll('.nav-drop').forEach(function (d) {
+      var b = d.querySelector('.nav-drop-btn');
+      function set(o) { b.setAttribute('aria-expanded', o); d.classList.toggle('open', o); }
+      b.addEventListener('click', function (e) { e.stopPropagation(); set(b.getAttribute('aria-expanded') !== 'true'); });
+      d.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
+      document.addEventListener('click', function (e) { if (!d.contains(e.target)) set(false); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+    });
+    function openHash() {
+      var id = decodeURIComponent(location.hash.slice(1)); if (!id) return;
+      var el = document.getElementById(id);
+      if (el && el.tagName === 'DETAILS') { el.open = true; setTimeout(function () { el.scrollIntoView(); }, 0); }
+    }
+    window.addEventListener('hashchange', openHash); openHash();
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () { addFooter(); phoneMenu(); });
-  } else { addFooter(); phoneMenu(); }
+    document.addEventListener('DOMContentLoaded', function () { addFooter(); phoneMenu(); treatmentsMenu(); });
+  } else { addFooter(); phoneMenu(); treatmentsMenu(); }
 })();
