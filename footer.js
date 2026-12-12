@@ -57,8 +57,9 @@
     <div>
       <h4>Professional</h4>
       <ul>
-        <li><a href="professionalcomingsoon.html">Practitioner Pathways</a></li>
-        <li><a href="professionalcomingsoon.html">Standards & Compliance</a></li>
+        <li><a href="professional.html#equipment">Professional Equipment</a></li>
+        <li><a href="professional.html#business">Business Support</a></li>
+        <li><a href="professional.html#journal">Practitioner Journal</a></li>
         <li><a href="portal.html">Private Portal</a></li>
       </ul>
     </div>
