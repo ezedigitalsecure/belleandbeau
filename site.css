@@ -95,3 +95,12 @@
 .nav-drop-menu a{padding:12px 0;font-size:11px;border-bottom:0}
 .nav-drop-menu a:first-child{border-bottom:0;margin:0;padding-bottom:12px}
 }
+
+/* Clearpay & Klarna banner */
+.pay-strip{display:block;position:relative;z-index:22;overflow:hidden;white-space:nowrap;text-decoration:none;background:linear-gradient(90deg,#b8862a,#e9c46a 50%,#b8862a);color:#17120b;padding:13px 0;border-bottom:1px solid rgba(23,18,11,.25)}
+.pay-track{display:inline-block;animation:pay-roll 38s linear infinite;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.pay-track span{margin:0 26px}.pay-track i{font-style:normal}.pay-track i:after{content:'✦';font-size:11px}
+.pay-strip:hover .pay-track{animation-play-state:paused}
+@keyframes pay-roll{to{transform:translateX(-50%)}}
+@media(max-width:560px){.pay-strip{padding:11px 0}.pay-track{font-size:13px;letter-spacing:.1em}}
+@media(prefers-reduced-motion:reduce){.pay-track{animation:none}}
