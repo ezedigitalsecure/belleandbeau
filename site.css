@@ -97,10 +97,9 @@
 }
 
 /* Clearpay & Klarna banner */
-.pay-strip{display:block;position:relative;z-index:22;overflow:hidden;white-space:nowrap;text-decoration:none;background:linear-gradient(90deg,#b8862a,#e9c46a 50%,#b8862a);color:#17120b;padding:13px 0;border-bottom:1px solid rgba(23,18,11,.25)}
-.pay-track{display:inline-block;animation:pay-roll 38s linear infinite;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
-.pay-track span{margin:0 26px}.pay-track i{font-style:normal}.pay-track i:after{content:'✦';font-size:11px}
-.pay-strip:hover .pay-track{animation-play-state:paused}
-@keyframes pay-roll{to{transform:translateX(-50%)}}
-@media(max-width:560px){.pay-strip{padding:11px 0}.pay-track{font-size:13px;letter-spacing:.1em}}
-@media(prefers-reduced-motion:reduce){.pay-track{animation:none}}
+.pay-strip{position:relative;z-index:22;display:flex;align-items:center;justify-content:center;gap:16px;padding:12px 24px;text-decoration:none;background:#f6efe3;color:#2a2219;border-bottom:1px solid rgba(189,134,22,.35);font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.35;letter-spacing:.02em;transition:background .4s ease}
+.pay-strip:hover{background:#f1e6d3}
+.pay-new{font-size:10px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#9a6c14;border:1px solid rgba(154,108,20,.5);padding:4px 8px}
+.pay-badges{display:flex;gap:6px;flex:none}.pay-badge{width:44px;height:28px;display:block;border-radius:4px}
+.pay-msg b{font-weight:600}.pay-go{font-weight:600;color:#9a6c14;white-space:nowrap}
+@media(max-width:760px){.pay-long{display:none}.pay-strip{gap:10px;padding:10px 14px;font-size:13px}.pay-new{display:none}.pay-badge{width:38px;height:24px}}
