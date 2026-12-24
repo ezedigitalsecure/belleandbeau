@@ -27,6 +27,7 @@
 .site-book{flex:none;border:1px solid #bd8616;padding:11px 18px;color:#fff!important;background:transparent;transition:background .25s ease,border-color .25s ease!important}
 .site-book:hover{background:#bd8616;color:#fff!important}
 .site-menu{display:none;background:none;border:0;color:#fff;cursor:pointer;align-items:center;gap:10px;padding:8px 0;font:600 11px 'DM Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase}
+@media(max-width:1060px){.site-menu{white-space:nowrap}}
 .site-menu i{position:relative;display:block;width:22px;height:1px;background:#fff}
 .site-menu i:before,.site-menu i:after{content:'';position:absolute;left:0;width:22px;height:1px;background:#fff;transition:transform .25s ease,top .25s ease}
 .site-menu i:before{top:-7px}.site-menu i:after{top:7px}
@@ -103,3 +104,25 @@
 .pay-badges{display:flex;gap:6px;flex:none}.pay-badge{width:44px;height:28px;display:block;border-radius:4px}
 .pay-msg b{font-weight:600}.pay-go{font-weight:600;color:#9a6c14;white-space:nowrap}
 @media(max-width:760px){.pay-long{display:none}.pay-strip{gap:10px;padding:10px 14px;font-size:13px}.pay-new{display:none}.pay-badge{width:38px;height:24px}}
+
+/* Coming in 2027 banner */
+.big-soon{position:relative;z-index:23;overflow:hidden;height:76px;background:linear-gradient(90deg,#c9942f,#f0cf80 50%,#c9942f);border-bottom:1px solid #100d09}
+.big-soon:before{content:'';position:absolute;inset:0;background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.75) 50%,transparent 65%) no-repeat;background-size:45% 100%;animation:big-shine 4.5s ease-in-out infinite;pointer-events:none}
+.big-soon a{display:flex;align-items:center;height:100%;color:#100d09;text-decoration:none;position:relative}
+.big-track{display:flex;flex:none;animation:big-move 38s linear infinite;will-change:transform}
+.big-run{display:flex;align-items:center;flex:none;white-space:nowrap}
+.big-run span{font-family:'Italiana',serif;font-size:36px;line-height:1;padding:0 26px}
+.big-run span:first-child{font-family:'DM Sans',sans-serif;font-weight:700;font-size:20px;background:#100d09;color:#f0cf80;padding:13px 20px;margin:0 8px}
+.big-run span:last-of-type{font-family:'DM Sans',sans-serif;font-weight:700;font-size:20px;text-decoration:underline;text-underline-offset:5px}
+.big-run i:after{content:'\2726';font-style:normal;font-size:14px}
+.big-run span:first-child+i{display:none}
+.big-pause{position:absolute;right:0;top:0;bottom:0;width:44px;border:0;background:#100d09;cursor:pointer;display:grid;place-items:center}
+.big-pause span{width:12px;height:14px;border:solid #f0cf80;border-width:0 4px}
+.big-soon.paused .big-pause span{width:0;height:0;border-width:8px 0 8px 13px;border-color:transparent transparent transparent #f0cf80}
+.big-soon a:focus-visible,.big-pause:focus-visible{outline:3px solid #fff;outline-offset:-4px}
+@media(hover:hover){.big-soon:hover .big-track{animation-play-state:paused}}
+.big-soon.paused .big-track,.big-soon.paused:before{animation-play-state:paused}
+@keyframes big-move{to{transform:translateX(-25%)}}
+@keyframes big-shine{0%{background-position:-90% 0}70%,100%{background-position:190% 0}}
+@media(max-width:760px){.big-soon{height:62px}.big-run span{font-size:28px;padding:0 18px}.big-run span:first-child,.big-run span:last-of-type{font-size:16px}.big-run span:first-child{padding:10px 14px}.big-track{animation-duration:26s}}
+@media(prefers-reduced-motion:reduce){.big-track,.big-soon:before{animation:none}.big-pause{display:none}}

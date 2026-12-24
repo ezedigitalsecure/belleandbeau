@@ -67,7 +67,7 @@
       <h4>Find Us</h4>
       <ul>
         <li>The Hideaway<br>8 Phelps Parade, Calne</li>
-        <li><a href="index.html#chester" class="ft-gift">Chester, coming in 2027</a></li>
+        <li><a href="body-contouring-chester.html" class="ft-gift">Chester, coming in 2027</a></li>
         <li><a href="tel:+447778997092">07778 997092</a> · <a href="https://wa.me/447778997092" target="_blank" rel="noopener">WhatsApp</a></li>
         <li><a href="mailto:hello@belleandbeauaesthetic.com">hello@belleandbeauaesthetic.com</a></li>
         <li><a href="https://www.fresha.com/en-GB/a/the-hideaway-beauty-calne-uk-8-phelps-parade-bqr1c6o4/booking?offerItems=sv%3A30336251" target="_blank" rel="noopener">Book a consultation</a></li>
