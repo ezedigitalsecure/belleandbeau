@@ -593,5 +593,6 @@ window.addEventListener('hashchange',openHash);openHash();})();
 </script>
 <script>(function(){var b=document.querySelector('.hero-snow');if(!b||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var n=innerWidth<700?24:46;for(var k=0;k<n;k++){var e=document.createElement('i');var flake=Math.random()<.35;var sz=flake?(14+Math.random()*14):(4+Math.random()*6);if(flake){e.className='f';e.textContent='\u2745';e.style.fontSize=sz+'px';}else{e.style.width=e.style.height=sz+'px';}e.style.left=(Math.random()*100)+'%';e.style.opacity=(.55+Math.random()*.45).toFixed(2);e.style.setProperty('--sway',((Math.random()*60)-30).toFixed(0)+'px');e.style.animationDuration=(9+Math.random()*10).toFixed(1)+'s';e.style.animationDelay=(-Math.random()*18).toFixed(1)+'s';b.appendChild(e);}})();</script>
 <script>(function(){var im=document.querySelectorAll('.opatra-show img');if(im.length<2||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var i=0;setInterval(function(){im[i].classList.remove('on');i=(i+1)%im.length;im[i].classList.add('on');},3500);})();</script>
+<script src="christmas-card.js" defer></script>
 </body>
 </html>
