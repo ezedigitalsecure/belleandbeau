@@ -2,47 +2,282 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; frame-src 'none'; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Bleu Boutique by Belle &amp; Beau | Body Oils, Balms &amp; Home Scents</title>
   <meta name="description" content="Bleu Boutique by Belle &amp; Beau: small-batch body oil, whipped body balm, room sprays and diffusers, blended by hand in Calne, Wiltshire. Pre-order for January.">
   <link rel="canonical" href="https://belleandbeauaesthetic.com/boutique.html">
-  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Belle &amp; Beau Aesthetic">
+  <meta property="og:title" content="Bleu Boutique by Belle &amp; Beau | Body Oils, Balms &amp; Home Scents">
+  <meta property="og:description" content="Bleu Boutique by Belle &amp; Beau: small-batch body oil, whipped body balm, room sprays and diffusers, blended by hand in Calne, Wiltshire. Pre-order for January.">
+  <meta property="og:url" content="https://belleandbeauaesthetic.com/boutique.html">
+  <meta property="og:image" content="https://belleandbeauaesthetic.com/images/boutique/nourishing-body-massage-oil-100ml.jpg">
+  <title>Bleu Boutique by Belle &amp; Beau | Body Oils, Balms &amp; Home Scents</title>
   <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-  <meta name="theme-color" content="#100d09">
+  <meta name="theme-color" content="#c38e18">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&amp;family=Italiana&amp;display=swap" rel="stylesheet">
-  <style>
-    *{box-sizing:border-box}
-    body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:#100d09;background-image:radial-gradient(ellipse 90% 55% at 50% 0,rgba(189,134,22,.26),transparent 70%);background-repeat:no-repeat;color:#f3eee7;font-family:'DM Sans',sans-serif;font-weight:300;text-align:center}
-    main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 24px 40px}
-    img{width:min(230px,58vw);height:auto;margin-bottom:44px}
-    h1{font-family:'Italiana',serif;font-weight:400;font-size:clamp(42px,8vw,76px);line-height:1.04;margin:0 0 22px;max-width:12ch;text-wrap:balance}
-    p{font-size:17px;line-height:1.7;max-width:36ch;margin:0;color:#d9d1c4;text-wrap:pretty}
-    nav{display:grid;gap:12px;width:min(360px,100%);margin:40px 0 34px}
-    nav a{display:block;padding:18px 20px;border:1px solid rgba(212,177,106,.55);color:#f3eee7;text-decoration:none;font-size:15px;font-weight:500;transition:background .2s,color .2s}
-    nav a:first-child{background:#d4b16a;border-color:#d4b16a;color:#100d09}
-    nav a:hover{background:#f3eee7;border-color:#f3eee7;color:#100d09}
-    a:focus-visible{outline:2px solid #fff;outline-offset:3px}
-    .q{font-size:15px} .q a,footer a{color:#d4b16a}
-    footer{padding:20px 24px 28px;font-size:13px;color:#a59d90} footer a{margin:0 8px}
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Italiana&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0d0a07;--ink:#1a120b;--ivory:#f7f1e8;--sand:#e4d2bc;--rose:#e0a88c;--gold:#e9c46a;--serif:'Italiana',serif;--sans:'DM Sans',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--black);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+main img{display:block;max-width:100%;height:auto}main button,main input,main select,main textarea{font:inherit}
+main [hidden],.b-bar[hidden]{display:none!important}
+main :focus-visible{outline:2px solid #bd8616;outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:100;background:#fff;padding:12px}
+main h1,main h2{font-family:var(--serif);font-weight:400;margin:0;text-wrap:balance}
+main h2{font-size:clamp(38px,4.6vw,64px);line-height:1.05;letter-spacing:-.015em}
+main h3{font:500 20px/1.3 var(--sans);margin:0}
+.b-btn{display:inline-block;min-height:48px;padding:12px 22px;border:1px solid;font:600 14px/22px var(--sans)!important;letter-spacing:.02em;text-decoration:none;text-align:center;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+.b-btn.gold{background:var(--gold);border-color:var(--gold);color:var(--black)}.b-btn.gold:hover{background:#fff;border-color:#fff}
+.b-btn.line{background:none;border-color:rgba(224,168,140,.7);color:var(--ivory)}.b-btn.line:hover{background:var(--rose);color:var(--black)}
+.b-btn.dark{background:var(--black);border-color:var(--black);color:#fff}.b-btn.dark:hover{background:#6d4a12;border-color:#6d4a12}
+.b-row{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+.b-hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:end;gap:3vw;padding:56px 5vw 0;background:radial-gradient(ellipse 48% 70% at 73% 62%,#6e431d 0%,#33200f 45%,var(--black) 100%);color:var(--ivory);overflow:hidden}
+.b-hero-copy{align-self:center;padding-bottom:56px}
+.b-hero h1{font-size:clamp(62px,8.6vw,136px);line-height:.88;letter-spacing:-.03em;background:linear-gradient(100deg,#b86f4e,#f3cbb3 35%,#e0a88c 60%,#f6dccb);-webkit-background-clip:text;background-clip:text;color:transparent}
+.b-hero h1 span{display:block;font-size:.3em;line-height:1.3;letter-spacing:.01em;margin-top:.5em}
+.b-hero p{max-width:32em;font-size:17px;margin:26px 0 30px}.b-hero .b-quiet{font-size:15px;color:#cdbfae;margin:22px 0 0}
+.b-feature{display:grid;grid-template-columns:1fr 1fr;align-items:center;background:var(--sand)}
+#body{background:#d0c8be}.blanket{background:var(--ivory)!important}
+.b-feature-pic{align-self:stretch;overflow:hidden}.b-feature-pic img{width:100%;height:100%;min-height:600px;max-height:760px;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,#000 70%,transparent);mask-image:linear-gradient(90deg,#000 70%,transparent)}
+.b-feature.flip .b-feature-pic{order:2}.flip .b-feature-pic img{-webkit-mask-image:linear-gradient(270deg,#000 70%,transparent);mask-image:linear-gradient(270deg,#000 70%,transparent)}
+.b-feature-copy{padding:72px 6vw}.b-feature-copy p{max-width:32em;margin:20px 0}.b-scent b{display:block;font-weight:600}
+.b-sizes{display:flex;gap:10px;margin:24px 0;max-width:340px}.b-sizes button{flex:1;min-height:48px;padding:8px 10px;border:1px solid rgba(26,18,11,.45);background:none;color:var(--ink);cursor:pointer}.b-sizes button[aria-pressed=true]{border:2px solid var(--black);font-weight:600;background:rgba(255,255,255,.45)}
+.b-buy{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}.b-price{font:500 30px/1 var(--sans)}.b-price small{font-size:14px;font-weight:400}
+main .b-when{font-size:15px}.b-feature a,.b-faq a,.b-order a:not(.b-btn){color:inherit}
+.b-dark{background:var(--black);color:var(--ivory);padding:96px 5vw 0}.b-dark:has(+.b-feature){padding-bottom:96px}
+.b-head{display:grid;grid-template-columns:1.2fr 1fr;gap:20px 6vw;align-items:end;margin-bottom:44px}.b-head h2{color:var(--rose)}.b-head p{margin:0;max-width:34em}
+.b-grid{display:grid;gap:40px 24px}.four{grid-template-columns:repeat(4,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.b-card{display:flex;flex-direction:column}.b-card>img{width:100%;aspect-ratio:1;object-fit:cover}.b-card>div{display:flex;flex-direction:column;flex:1;padding-top:20px}
+.b-card p{margin:10px 0 18px;font-size:15px;color:#d8ccbd}.b-card .b-buy{margin-top:auto;justify-content:space-between}.b-card .b-price{font-size:24px}
+.b-tick{display:flex;gap:10px;align-items:flex-start;font-size:15px;cursor:pointer}.b-tick input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:#bd8616}.b-card .b-tick{margin-bottom:18px}
+.b-note{margin:32px 0 0;font-size:15px;color:#cdbfae}
+.b-next{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 5vw;background:#2a1a0e;color:var(--ivory);padding:72px 5vw}.b-next p{margin:10px 0 22px;color:#e3d6c6}.b-next>div{display:flex;flex-direction:column;align-items:flex-start}.b-next>div>:last-child{margin-top:auto}.b-link{color:var(--ivory);padding:10px 0}
+.b-order{background:var(--ivory);padding:96px 5vw;scroll-margin-top:0}.b-order-in{display:grid;grid-template-columns:1fr 1fr;gap:48px 7vw;max-width:1200px;margin:auto}
+#lines{list-style:none;margin:28px 0 0;padding:0}#lines li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px 16px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(26,18,11,.2)}#lines small{display:block;font-size:14px;color:#5f5346}
+.b-qty{display:flex;align-items:center}.b-qty button{width:44px;height:44px;border:1px solid rgba(26,18,11,.35);background:none;color:var(--ink);font-size:20px;cursor:pointer}.b-qty span{min-width:36px;text-align:center}
+#lines b{min-width:64px;text-align:right;font-weight:500}#total{font-size:20px;font-weight:600;margin:20px 0 0}#empty{margin:24px 0}
+#reserveForm{display:flex;flex-direction:column;position:relative}#reserveForm>label:not(.b-tick){font-weight:600;font-size:15px;margin-bottom:6px}
+#reserveForm input:not([type=checkbox]),#reserveForm select,#reserveForm textarea{width:100%;min-height:50px;padding:12px 14px;margin-bottom:20px;border:1px solid #a8977f;background:#fff;color:var(--ink);font-size:16px;border-radius:0}#reserveForm textarea{min-height:110px;resize:vertical}
+#reserveForm .b-btn{margin-top:24px}#reserveForm .b-btn.gold{background:var(--black);border-color:var(--black);color:#fff}#formError{margin:18px 0 0;color:#9c1c12;font-weight:500}.b-hp{position:absolute;left:-9999px}
+#reserveStatus h3{font:400 34px/1.15 var(--serif)}
+.b-faq{background:var(--sand);padding:88px 5vw;display:grid;grid-template-columns:1fr 1.5fr;gap:28px 6vw}.b-faq details{border-bottom:1px solid rgba(26,18,11,.3)}.b-faq summary{padding:20px 0;font-size:19px;font-weight:500;cursor:pointer}.b-faq details p{margin:0 0 22px;max-width:62ch}.b-small{grid-column:1/-1;font-size:14px;margin:20px 0 0}
+.b-bar{position:fixed;z-index:50;left:50%;bottom:16px;transform:translateX(-50%);width:min(480px,calc(100% - 32px));display:flex;justify-content:space-between;gap:16px;padding:15px 20px;background:var(--gold);color:var(--black);text-decoration:none;font:500 15px/1.4 var(--sans);box-shadow:0 10px 34px rgba(0,0,0,.45)}.b-bar b{font-weight:600;text-decoration:underline;white-space:nowrap}
+@media(max-width:1080px){.four{grid-template-columns:1fr 1fr}}
+@media(max-width:800px){
+.b-hero{grid-template-columns:1fr;padding:40px 22px 0;background:radial-gradient(ellipse 90% 42% at 50% 78%,#6e431d 0%,#33200f 50%,var(--black) 100%)}.b-hero-copy{padding:0}.b-hero-pic{margin:8px -8px 0}
+.b-feature{grid-template-columns:1fr}.b-feature .b-feature-pic{order:0!important}.b-feature-pic img,.flip .b-feature-pic img{min-height:0;max-height:none;aspect-ratio:1;-webkit-mask-image:linear-gradient(#000 93%,transparent);mask-image:linear-gradient(#000 93%,transparent)}.blanket .b-feature-pic img{object-position:center 85%}
+.b-feature-copy{padding:8px 22px 60px}.b-dark{padding:68px 22px 0}.b-dark:has(+.b-feature){padding-bottom:68px}.b-head{grid-template-columns:1fr}
+.three,.b-next,.b-order-in,.b-faq{grid-template-columns:1fr}.b-next,.b-order,.b-faq{padding:64px 22px}}
+@media(max-width:560px){.four{grid-template-columns:1fr}.four .b-card{display:grid;grid-template-columns:40% minmax(0,1fr);gap:18px;align-items:start}.four .b-card>img{aspect-ratio:3/4}.four .b-card>div{padding:0}.b-card h3{font-size:18px}#lines li{grid-template-columns:minmax(0,1fr) auto}#lines li>div:first-child{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee-track{animation:none!important}}
+.marquee{overflow:hidden;white-space:nowrap;font-family:var(--serif)}.marquee-track{display:inline-block;animation:marquee 40s linear infinite}.marquee span{margin:0 30px}.marquee i{font-style:normal}.marquee i:after{content:'✦'}@keyframes marquee{to{transform:translateX(-50%)}}
+</style>
+  <link rel="stylesheet" href="site.css?v=7">
+<style id="marquee-luxe">
+.marquee{position:relative;background:linear-gradient(180deg,#17120b 0%,#0d0a06 100%);padding:17px 0;border-top:1px solid rgba(214,170,74,.55);border-bottom:1px solid rgba(214,170,74,.55);box-shadow:inset 0 1px 0 rgba(255,236,190,.08),inset 0 -1px 0 rgba(255,236,190,.08)}
+.marquee:before,.marquee:after{content:"";position:absolute;top:0;bottom:0;width:12vw;z-index:1;pointer-events:none}
+.marquee:before{left:0;background:linear-gradient(90deg,#100d09,rgba(16,13,9,0))}
+.marquee:after{right:0;background:linear-gradient(270deg,#100d09,rgba(16,13,9,0))}
+.marquee-track{font-size:19px;letter-spacing:.06em}
+.marquee span{background:linear-gradient(100deg,#a87a1c 0%,#e9c46a 30%,#fff3cf 48%,#e9c46a 62%,#a87a1c 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:marquee-foil 5s linear infinite}
+.marquee i:after{color:#e9c46a;font-size:10px;text-shadow:0 0 6px rgba(233,196,106,.8)}
+@keyframes marquee-foil{from{background-position:120% 0}to{background-position:-120% 0}}
+@media(prefers-reduced-motion:reduce){.marquee span{animation:none}}
+</style>
+<style id="bbt-christmas">.bbt-flake{width:15px;height:15px;flex:none;color:#e9c46a;filter:drop-shadow(0 0 4px rgba(233,196,106,.55));animation:bbt-flake 6s linear infinite}@keyframes bbt-flake{to{transform:rotate(360deg)}}.bbt-snow{position:absolute;inset:0;pointer-events:none;z-index:1;background-image:radial-gradient(1.5px 1.5px at 8% 20%,rgba(233,196,106,.9),transparent),radial-gradient(1px 1px at 23% 70%,rgba(255,255,255,.8),transparent),radial-gradient(1.5px 1.5px at 41% 35%,rgba(233,196,106,.8),transparent),radial-gradient(1px 1px at 57% 80%,rgba(255,255,255,.7),transparent),radial-gradient(1.5px 1.5px at 73% 25%,rgba(233,196,106,.9),transparent),radial-gradient(1px 1px at 88% 60%,rgba(255,255,255,.8),transparent);background-size:100% 56px;animation:bbt-snow 6s linear infinite}@keyframes bbt-snow{from{background-position:0 -56px}to{background-position:0 56px}}@media(prefers-reduced-motion:reduce){.bbt-snow,.bbt-flake{animation:none}}</style>
+<style id="bbt-flakes">.bbt-snow{background:none!important;animation:none!important;overflow:hidden}.bbt-snow i{position:absolute;top:-20px;color:#fff;font-style:normal;line-height:1;opacity:.9;text-shadow:0 0 6px rgba(233,196,106,.9);animation:bbt-fall 5s linear infinite}.bbt-snow i:nth-child(1){left:4%;font-size:14px;animation-delay:-0s;animation-duration:4.5s}.bbt-snow i:nth-child(2){left:12%;font-size:10px;animation-delay:-2.2s;animation-duration:5.5s}.bbt-snow i:nth-child(3){left:21%;font-size:16px;animation-delay:-1s;animation-duration:6.5s}.bbt-snow i:nth-child(4){left:30%;font-size:11px;animation-delay:-3.4s;animation-duration:4.5s}.bbt-snow i:nth-child(5){left:39%;font-size:13px;animation-delay:-0.6s;animation-duration:5.5s}.bbt-snow i:nth-child(6){left:48%;font-size:17px;animation-delay:-2.8s;animation-duration:6.5s}.bbt-snow i:nth-child(7){left:57%;font-size:10px;animation-delay:-1.6s;animation-duration:4.5s}.bbt-snow i:nth-child(8){left:66%;font-size:14px;animation-delay:-4s;animation-duration:5.5s}.bbt-snow i:nth-child(9){left:75%;font-size:12px;animation-delay:-0.3s;animation-duration:6.5s}.bbt-snow i:nth-child(10){left:84%;font-size:16px;animation-delay:-2.5s;animation-duration:4.5s}.bbt-snow i:nth-child(11){left:93%;font-size:11px;animation-delay:-1.2s;animation-duration:5.5s}@keyframes bbt-fall{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(6px,45px) rotate(90deg)}100%{transform:translate(-4px,90px) rotate(180deg)}}@media(prefers-reduced-motion:reduce){.bbt-snow i{animation:none;top:40%}}</style>
 </head>
 <body>
-  <main>
-    <img src="belle-beau-logo-footer-white.png" alt="Belle &amp; Beau" width="600" height="280">
-    <h1>Back in the new year</h1>
-    <p>Our website is having a little rest. Bookings are still open, so choose your time below.</p>
-    <nav aria-label="Book online">
-      <a href="https://www.fresha.com/en-GB/a/the-hideaway-beauty-calne-uk-8-phelps-parade-bqr1c6o4/booking" rel="noopener">Book a treatment</a>
-      <a href="https://www.fresha.com/en-GB/a/the-hideaway-beauty-calne-uk-8-phelps-parade-bqr1c6o4/booking?offerItems=sv%3A30336251" rel="noopener">Book a consultation</a>
-      <a href="https://www.fresha.com/en-GB/a/the-hideaway-beauty-calne-uk-8-phelps-parade-bqr1c6o4/booking?offerItems=sv%3A26599573" rel="noopener">Book a Glow Facial</a>
-    </nav>
-    <p class="q">Any questions? <a href="mailto:hello@belleandbeauaesthetic.com">hello@belleandbeauaesthetic.com</a></p>
-  </main>
-  <footer>The Hideaway, 8 Phelps Parade, Calne<br><br><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></footer>
+  <a class="skip" href="#main">Skip to content</a>
+<div class="big-soon" role="region" aria-label="Coming spring 2027"><a href="/body-contouring-chester.html" aria-label="Coming spring 2027: Belle &amp; Beau Clinic and Academy in Chester, serving Liverpool, Manchester, Cheshire and North Wales. Join the waiting list."><span class="big-track" aria-hidden="true"><span class="big-run"><span>Coming spring 2027</span><i></i><span>Belle &amp; Beau Clinic &amp; Academy</span><i></i><span>Chester</span><i></i><span>Liverpool</span><i></i><span>Manchester</span><i></i><span>Cheshire</span><i></i><span>North Wales</span><i></i><span>Join the waiting list</span><i></i></span><span class="big-run"><span>Coming spring 2027</span><i></i><span>Belle &amp; Beau Clinic &amp; Academy</span><i></i><span>Chester</span><i></i><span>Liverpool</span><i></i><span>Manchester</span><i></i><span>Cheshire</span><i></i><span>North Wales</span><i></i><span>Join the waiting list</span><i></i></span><span class="big-run"><span>Coming spring 2027</span><i></i><span>Belle &amp; Beau Clinic &amp; Academy</span><i></i><span>Chester</span><i></i><span>Liverpool</span><i></i><span>Manchester</span><i></i><span>Cheshire</span><i></i><span>North Wales</span><i></i><span>Join the waiting list</span><i></i></span><span class="big-run"><span>Coming spring 2027</span><i></i><span>Belle &amp; Beau Clinic &amp; Academy</span><i></i><span>Chester</span><i></i><span>Liverpool</span><i></i><span>Manchester</span><i></i><span>Cheshire</span><i></i><span>North Wales</span><i></i><span>Join the waiting list</span><i></i></span></span></a><button type="button" class="big-pause" aria-pressed="false" aria-label="Pause the moving banner" onclick="var b=this.parentNode.classList.toggle('paused');this.setAttribute('aria-pressed',b)"><span aria-hidden="true"></span></button></div>
+<a class="pay-strip" href="/#pricing"><span class="pay-new">New</span><span class="pay-badges"><svg class="pay-badge" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24"><path fill="#b2fce4" d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z"/><path d="m27.4 6.8-2.7-1.6-2.7-1.6c-1.8-1-4.1.3-4.1 2.4v.4c0 .2.1.4.3.5l1.3.7c.4.2.8-.1.8-.5v-.8c0-.4.4-.7.8-.5l2.5 1.4 2.4 1.5c.4.2.4.7 0 .9l-2.5 1.4-2.5 1.6c-.4.2-.8-.1-.8-.5v-.4c0-2.1-2.3-3.4-4.1-2.4l-2.7 1.6-2.7 1.6c-1.8 1-1.8 3.7 0 4.7l2.7 1.6 2.7 1.6c1.8 1 4.1-.3 4.1-2.4v-.4c0-.2-.1-.4-.3-.5l-1.3-.7c-.4-.2-.8.1-.8.5v.8c0 .4-.4.7-.8.5l-2.5-1.4-2.5-1.5c-.4-.2-.4-.7 0-.9l2.5-1.4 2.5-1.4c.4-.2.8.1.8.5v.4c0 2.1 2.3 3.4 4.1 2.4l2.7-1.6 2.7-1.6c1.9-1.2 1.9-3.8.1-4.9z"/></svg><svg class="pay-badge" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" fill="none"><rect width="38" height="24" rx="2" fill="#FFA8CD"/><rect x=".5" y=".5" width="37" height="23" rx="1.5" stroke="#000" stroke-opacity=".07"/><path d="M30.62 14.755c-.662 0-1.179-.554-1.179-1.226 0-.673.517-1.226 1.18-1.226.663 0 1.18.553 1.18 1.226 0 .672-.517 1.226-1.18 1.226zm-.33 1.295c.565 0 1.286-.217 1.686-1.068l.04.02c-.176.465-.176.742-.176.81v.11h1.423v-4.786H31.84v.109c0 .069 0 .346.175.81l-.039.02c-.4-.85-1.121-1.068-1.687-1.068-1.355 0-2.31 1.088-2.31 2.522 0 1.433.955 2.521 2.31 2.521zm-4.788-5.043c-.643 0-1.15.228-1.56 1.068l-.039-.02c.175-.464.175-.741.175-.81v-.11h-1.423v4.787h1.462V13.4c0-.662.38-1.078.995-1.078.614 0 .917.356.917 1.068v2.532h1.462v-3.046c0-1.088-.838-1.869-1.989-1.869zm-4.963 1.068l-.039-.02c.176-.464.176-.741.176-.81v-.11h-1.424v4.787h1.463l.01-2.304c0-.673.35-1.078.926-1.078.156 0 .282.02.429.06v-1.464c-.644-.139-1.22.109-1.54.94zm-4.65 2.68c-.664 0-1.18-.554-1.18-1.226 0-.673.516-1.226 1.18-1.226.662 0 1.179.553 1.179 1.226 0 .672-.517 1.226-1.18 1.226zm-.332 1.295c.565 0 1.287-.217 1.687-1.068l.038.02c-.175.465-.175.742-.175.81v.11h1.424v-4.786h-1.424v.109c0 .069 0 .346.175.81l-.038.02c-.4-.85-1.122-1.068-1.687-1.068-1.356 0-2.311 1.088-2.311 2.522 0 1.433.955 2.521 2.31 2.521zm-4.349-.128h1.463V9h-1.463v6.922zM10.136 9H8.644c0 1.236-.751 2.343-1.892 3.134l-.448.317V9h-1.55v6.922h1.55V12.49l2.564 3.43h1.892L8.293 12.64c1.121-.82 1.852-2.096 1.843-3.639z" fill="#0B051D"/></svg></span><span class="pay-msg"><b>Clearpay &amp; Klarna now accepted.</b> <span class="pay-long">Spread the cost of treatments, Academy courses or Boutique purchases.</span></span><span class="pay-go">See prices&nbsp;→</span></a>
+<div class="bbt" role="region" aria-label="Latest from Belle &amp; Beau"><div class="bbt-label"><svg class="bbt-flake" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.34 7l17.32 10M3.34 17l17.32-10M12 2l-2.2 2.2M12 2l2.2 2.2M12 22l-2.2-2.2M12 22l2.2-2.2M3.34 7l.8 3M3.34 7l3-.8M20.66 17l-.8-3M20.66 17l-3 .8M3.34 17l3 .8M3.34 17l.8-3M20.66 7l-3-.8M20.66 7l-.8 3"/></svg><span class="txt">Merry Christmas</span></div><span class="bbt-snow" aria-hidden="true"><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i><i>❄</i></span><div class="bbt-stage"><a href="index.html#laser"><b>Now introducing</b><span class="msg">Laser hair removal at The Hideaway, Calne</span><span class="sm">Laser hair removal</span><span class="go">See prices →</span></a><a href="glow.html"><b>Free download</b><span class="msg">The Glow Ritual: small daily habits to feel more like you</span><span class="sm">The Glow Ritual</span><span class="go">Get yours →</span></a><a href="https://www.fresha.com/en-GB/a/the-hideaway-beauty-calne-uk-8-phelps-parade-bqr1c6o4/booking?offerItems=sv%3A30336251" target="_blank" rel="noopener"><b>Free consultation</b><span class="msg">Normally £25, complimentary for a limited time</span><span class="sm">Normally £25</span><span class="go">Book now →</span></a><a href="index.html#body-contouring"><b>Now at The Hideaway</b><span class="msg">Body contouring in Calne</span><span class="sm">Body contouring</span><span class="go">Find out more →</span></a></div></div>
+<header class="site-nav"><a class="site-logo" href="/" aria-label="Belle &amp; Beau home"><img src="belle-beau-logo-footer-white.png" alt="Belle &amp; Beau" width="73" height="34"></a><button class="site-menu" type="button" aria-expanded="false" aria-controls="siteLinks"><i></i>Menu</button><nav class="site-links" id="siteLinks" aria-label="Main menu"><div class="nav-drop"><button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="navTreatments">Treatments</button><div class="nav-drop-menu" id="navTreatments"><a href="/#pricing">All treatments &amp; prices</a><a href="/#body-contouring">Body contouring</a><a href="/#beau">Beau: for men</a><a href="/#laser">Laser hair removal</a><a href="/#christmas">Facials</a><a href="/#injectables">Injectables &amp; regenerative</a><a href="/#anti-wrinkle">Anti-wrinkle</a><a href="/manual-lymphatic-drainage-calne.html">MLD massage</a><a href="/infrared-sauna-blanket-calne.html">Infrared sauna blanket</a><a href="/#add-ons">All add-ons</a><a href="/#packages">Combined packages</a></div></div><a href="/#owner">Meet Nicki</a><a href="/#locations">Locations</a><a href="academy.html">Academy</a><a href="boutique.html" aria-current="page">Boutique</a><a href="professional.html">For Professionals</a><a href="#contact">Contact</a></nav><a class="site-book" href="https://www.fresha.com/en-GB/a/the-hideaway-beauty-calne-uk-8-phelps-parade-bqr1c6o4/booking?offerItems=sv%3A30336251" target="_blank" rel="noopener">Book a consultation</a></header>
+<main id="main">
+<section class="b-hero">
+  <div class="b-hero-copy">
+    <h1>Bleu Boutique <span>by Belle &amp; Beau</span></h1>
+    <p>Body oils, balms and home scents, blended by hand in small batches in Calne. Made with the same care we give you in the treatment room, for your own bathroom shelf.</p>
+    <div class="b-row"><a class="b-btn gold" href="#body">Shop the collection</a><a class="b-btn line" href="#home-scent">Home scents</a></div>
+    <p class="b-quiet">Pre-orders are open for January. You pay nothing today.</p>
+  </div>
+  <div class="b-hero-pic"><img src="images/boutique/bleu-boutique-range.webp" width="1240" height="1040" fetchpriority="high" alt="Bleu Boutique by Belle &amp; Beau: Nourishing Body Massage Oil, Whipped Body Balm and Calm Sanctuary Diffuser Blend in amber glass with black and rose gold labels"></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Made by hand</span><i></i><span>Small batch</span><i></i><span>Practitioner formulated</span><i></i><span>Gift ready</span><i></i><span>Made in Calne</span><i></i><span>Made by hand</span><i></i><span>Small batch</span><i></i><span>Practitioner formulated</span><i></i><span>Gift ready</span><i></i><span>Made in Calne</span><i></i><span>Made by hand</span><i></i><span>Small batch</span><i></i><span>Practitioner formulated</span><i></i><span>Gift ready</span><i></i><span>Made in Calne</span><i></i><span>Made by hand</span><i></i><span>Small batch</span><i></i><span>Practitioner formulated</span><i></i><span>Gift ready</span><i></i><span>Made in Calne</span><i></i></div></div>
+
+<section class="b-feature" id="body" data-name="Nourishing Body Massage Oil" data-opt="100ml" data-price="34">
+  <div class="b-feature-pic"><img src="images/boutique/nourishing-body-massage-oil-100ml.jpg" data-100ml="images/boutique/nourishing-body-massage-oil-100ml.jpg" data-250ml="images/boutique/nourishing-body-massage-oil-250ml.jpg" width="1000" height="1000" loading="lazy" alt="Bleu Boutique Nourishing Body Massage Oil in amber glass with a black and rose gold label"></div>
+  <div class="b-feature-copy">
+    <h2>Nourishing Body Massage Oil</h2>
+    <p>The oil Nicki reaches for in her treatment room. A silky blend of jojoba, sweet almond and grapeseed with vitamin E: light enough to glide, rich enough to nourish, and never greasy.</p>
+    <p class="b-scent"><b>Scent</b> Grapefruit, cypress, lavender, rosemary and ginger</p>
+    <div class="b-sizes" role="group" aria-label="Choose a size"><button type="button" aria-pressed="true" data-size="100ml" data-price="34">100ml</button><button type="button" aria-pressed="false" data-size="250ml" data-price="69">250ml</button></div>
+    <div class="b-buy"><span class="b-price">£34</span><button class="b-btn dark" type="button" data-add>Add to order</button></div>
+    <p class="b-when">In final production. Pre-order for January.</p>
+  </div>
+</section>
+
+<section class="b-feature flip" data-name="Whipped Body Balm" data-opt="250ml" data-price="42">
+  <div class="b-feature-pic"><img src="images/boutique/whipped-body-balm.jpg" width="1000" height="1000" loading="lazy" alt="Bleu Boutique Whipped Body Balm, 250ml amber glass jar with a black lid"></div>
+  <div class="b-feature-copy">
+    <h2>Whipped Body Balm</h2>
+    <p>Shea and cocoa butter whipped into a rich balm that melts into the skin. Lovely on elbows, knees and anywhere that needs a little extra care.</p>
+    <p class="b-scent"><b>Scent</b> Cypress, lemongrass, grapefruit and geranium</p>
+    <div class="b-buy"><span class="b-price">£42</span><button class="b-btn dark" type="button" data-add>Add to order</button></div>
+    <p class="b-when">250ml jar. In final production. Pre-order for January.</p>
+  </div>
+</section>
+
+<section class="b-dark" id="home-scent">
+  <div class="b-head"><h2>The scent of our treatment room, at home</h2><p>For your home, your car and your bathroom. Each one is blended by hand in Calne, and ready to pre-order for January.</p></div>
+  <div class="b-grid four">
+    <article class="b-card" data-name="Calm Sanctuary Diffuser Blend" data-opt="10ml" data-price="16"><img src="images/boutique/calm-sanctuary-blend.jpg" width="1000" height="888" loading="lazy" alt="Bleu Boutique Calm Sanctuary Diffuser Blend, 10ml amber bottle beside dried lavender"><div><h3>Calm Sanctuary Diffuser Blend</h3><p>Pure essential oils for slow evenings. Lemongrass, lavender, grapefruit, rosemary and geranium. For diffuser use only.</p><div class="b-buy"><span class="b-price">£16 <small>10ml</small></span><button class="b-btn line" type="button" data-add>Add to order</button></div></div></article>
+    <article class="b-card" data-name="Calm Sanctuary Room &amp; Linen Spray" data-opt="100ml" data-price="18"><img src="images/boutique/calm-sanctuary-room-linen-spray.jpg" width="1000" height="1000" loading="lazy" alt="Bleu Boutique Calm Sanctuary Room and Linen Spray, 100ml amber bottle"><div><h3>Calm Sanctuary Room &amp; Linen Spray</h3><p>Our treatment-room scent in a fine mist. Spray into the air, or lightly over pillows and throws.</p><div class="b-buy"><span class="b-price">£18 <small>100ml</small></span><button class="b-btn line" type="button" data-add>Add to order</button></div></div></article>
+    <article class="b-card" data-name="Fresh Sanctuary Bathroom Drops" data-opt="10ml" data-price="14"><img src="images/boutique/fresh-sanctuary-bathroom-drops.jpg" width="1000" height="888" loading="lazy" alt="Bleu Boutique Fresh Sanctuary Bathroom Drops, 10ml amber bottle"><div><h3>Fresh Sanctuary Bathroom Drops</h3><p>A few drops in the toilet before you go, and all anyone notices is bright citrus. Around 50 uses.</p><div class="b-buy"><span class="b-price">£14 <small>10ml</small></span><button class="b-btn line" type="button" data-add>Add to order</button></div></div></article>
+    <article class="b-card" data-name="Calm Sanctuary Car Diffuser" data-price="16"><img src="images/boutique/car-diffusers.jpg" width="600" height="600" loading="lazy" alt="Small hanging glass car diffusers with wooden caps"><div><h3>Calm Sanctuary Car Diffuser</h3><p>A little glass bottle with a wooden cap. Hang it from your mirror for a calmer drive.</p><div class="b-buy"><span class="b-price">£16</span><button class="b-btn line" type="button" data-add>Add to order</button></div></div></article>
+  </div>
+</section>
+
+<section class="b-dark" id="diffusers">
+  <div class="b-head"><h2>Glass and walnut diffusers</h2><p>Waterless nebulisers with a brushed brass dial. They turn pure essential oil into a fine mist with no water and no heat, so the scent stays true.</p></div>
+  <div class="b-grid three">
+    <article class="b-card" data-name="Glass &amp; Walnut Diffuser" data-price="65" data-bundle><img src="images/boutique/glass-walnut-diffuser.jpg" width="1000" height="1000" loading="lazy" alt="Clear glass diffuser on a walnut base with a brass dial"><div><h3>Glass &amp; Walnut</h3><p>A single glass teardrop on a walnut base. Pure, simple and quietly beautiful.</p><label class="b-tick"><input type="checkbox"> Add Calm Sanctuary for £10</label><div class="b-buy"><span class="b-price">£65</span><button class="b-btn line" type="button" data-add>Add to order</button></div></div></article>
+    <article class="b-card" data-name="Amber Drop Diffuser" data-price="65" data-bundle><img src="images/boutique/amber-drop-diffuser.jpg" width="1000" height="1000" loading="lazy" alt="Amber glass drop diffuser set into a walnut block"><div><h3>Amber Drop</h3><p>A warm amber drop set into solid walnut. Rechargeable, so it moves with you from room to room.</p><label class="b-tick"><input type="checkbox"> Add Calm Sanctuary for £10</label><div class="b-buy"><span class="b-price">£65</span><button class="b-btn line" type="button" data-add>Add to order</button></div></div></article>
+    <article class="b-card" data-name="Edison Glow Diffuser" data-price="89" data-bundle><img src="images/boutique/edison-glow-diffuser.jpg" width="1000" height="1000" loading="lazy" alt="Walnut diffuser with a glowing filament bulb"><div><h3>Edison Glow</h3><p>The same glass and walnut with a warm filament bulb. Scent and lamp in one.</p><label class="b-tick"><input type="checkbox"> Add Calm Sanctuary for £10</label><div class="b-buy"><span class="b-price">£89</span><button class="b-btn line" type="button" data-add>Add to order</button></div></div></article>
+  </div>
+  <p class="b-note">Pre-order. We'll confirm the dispatch date with you when you order.</p>
+</section>
+
+<section class="b-feature blanket" id="sauna-blanket" data-name="Belle &amp; Beau Sauna Blanket" data-opt="brown and gold" data-price="525">
+  <div class="b-feature-pic"><img src="images/boutique/sauna-blanket.jpg" width="900" height="1200" loading="lazy" alt="The Belle &amp; Beau infrared sauna blanket with gold embroidery, on a treatment couch with its controller"></div>
+  <div class="b-feature-copy">
+    <h2>The Belle &amp; Beau sauna blanket</h2>
+    <p>Our own low-EMF, salon-grade infrared sauna blanket, with a digital timer and temperature control. Brown matte faux leather, embroidered in gold thread.</p>
+    <div class="b-sizes" role="group" aria-label="Choose a finish"><button type="button" aria-pressed="true" data-size="brown and gold" data-price="525">Brown and gold</button><button type="button" aria-pressed="false" data-size="fully customised" data-price="650">Make it yours</button></div>
+    <p class="b-scent">Make it yours: choose your colour and leather finish, and have your own logo embroidered in your choice of thread. Ideal for salons and clinics.</p>
+    <div class="b-buy"><span class="b-price">£525</span><button class="b-btn dark" type="button" data-add>Add to order</button></div>
+    <p class="b-when">Ordering for a salon? <a href="professional.html#trade">See trade prices and bulk oils</a></p>
+  </div>
+</section>
+
+<section class="b-next">
+  <div data-name="Waitlist: Glow Mist"><h3>Glow Mist</h3><p>Coming soon. A fine, refreshing face and body mist for a quick moment of calm.</p><button class="b-btn line" type="button" data-add>Join the waitlist</button></div>
+  <div data-name="Waitlist: Body Scrub"><h3>Body Scrub</h3><p>Coming soon. A polishing scrub to prepare your skin for oil and balm.</p><button class="b-btn line" type="button" data-add>Join the waitlist</button></div>
+  <div data-name="Gift set (please tell us more)"><h3>Gift sets and vouchers</h3><p>A hand-wrapped Bleu Boutique gift set, or a voucher towards a treatment.</p><div class="b-row"><button class="b-btn line" type="button" data-add>Ask about gift sets</button><a class="b-link" href="https://www.fresha.com/en-GB/a/the-hideaway-beauty-calne-uk-8-phelps-parade-bqr1c6o4/booking?offerItems=sv%3A30336251" target="_blank" rel="noopener noreferrer">Buy a voucher</a></div></div>
+</section>
+
+<section class="b-order" id="reserve">
+  <div class="b-order-in">
+    <div>
+      <h2>Your order</h2>
+      <ul id="lines"></ul>
+      <p id="empty">Nothing here yet. <a href="#body">Choose something from the collection</a> and it will appear here.</p>
+      <p id="total" hidden></p>
+      <p class="b-when">No payment is taken now. We'll email you to confirm your order, the total, and how you'd like to pay.</p>
+    </div>
+    <form id="reserveForm" novalidate>
+      <p class="b-hp"><label>Leave this field empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
+      <label for="rName">Your name</label><input id="rName" name="name" autocomplete="name" required>
+      <label for="rEmail">Email address</label><input id="rEmail" name="email" type="email" autocomplete="email" required>
+      <label for="rHow">Collection or delivery</label><select id="rHow" name="collection_or_delivery"><option>Collect in Calne</option><option>UK delivery, please quote me</option></select>
+      <label for="rMsg">Message (optional)</label><textarea id="rMsg" name="message" placeholder="Gift wrapping, salon quantities…"></textarea>
+      <label class="b-tick"><input type="checkbox" id="rOk" name="consent" required> I'm happy for Belle &amp; Beau to contact me about this order. My details are never shared.</label>
+      <p id="formError" role="alert" hidden></p>
+      <button class="b-btn gold" type="submit">Send my order</button>
+    </form>
+    <div id="reserveStatus" role="status" hidden><h3>Thank you, your order has been sent.</h3><p>We'll be in touch personally to confirm it. Keep an eye on your inbox, and your spam folder just in case.</p></div>
+  </div>
+</section>
+
+<section class="b-faq" id="faq">
+  <h2>Good to know</h2>
+  <div>
+  <details><summary>How does ordering work?</summary><p>Add what you'd like and send us the form. No payment is taken now. We'll email you to confirm your order, the total and how you'd like to pay, then let you know when it's ready.</p></details>
+  <details><summary>Collection and delivery</summary><p>Collect from our studio in Calne at your next appointment, or ask us about UK delivery when you order.</p></details>
+  <details><summary>Ingredients and allergens</summary><p>Full ingredient lists are printed on every label. Our products contain essential oils, and our body oil and balm contain nut-derived ingredients (sweet almond oil and shea butter). If you have a nut allergy or sensitive skin, please ask us before ordering.</p></details>
+  <details><summary>Using your products safely</summary><p>Oils and balms are for external use only. Patch test before first use and avoid the eyes. If you are pregnant, breastfeeding or under medical care, check with your GP first. Calm Sanctuary, the bathroom drops and the car diffusers are concentrated blends for fragrance use only. Never apply them to the skin, and keep them away from children and pets.</p></details>
+  </div>
+  <p class="b-small">Bleu Boutique body products are handmade in small batches and are cosmetic products for external use. They are not intended to diagnose, treat or prevent any medical condition.</p>
+</section>
+</main>
+<a class="b-bar" id="bar" href="#reserve" hidden><span id="barText" role="status"></span><b>View my order</b></a>
+<script>
+{
+  const $=id=>document.getElementById(id), KEY='bleu-order';
+  let order=[];
+  try{order=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
+  const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(order))}catch(e){}};
+  const money=n=>'£'+n.toLocaleString('en-GB');
+  const count=()=>order.reduce((n,l)=>n+l.qty,0), sum=()=>order.reduce((n,l)=>n+(l.price||0)*l.qty,0);
+
+  function draw(){
+    const ul=$('lines'); ul.textContent='';
+    order.forEach((l,i)=>{
+      const li=document.createElement('li'), name=document.createElement('div'), q=document.createElement('div'), p=document.createElement('b');
+      name.textContent=l.name; if(l.opt){const s=document.createElement('small');s.textContent=l.opt;name.append(s)}
+      q.className='b-qty';
+      const step=(label,txt,d)=>{const b=document.createElement('button');b.type='button';b.textContent=txt;b.setAttribute('aria-label',label+' '+l.name);b.onclick=()=>{l.qty+=d;if(l.qty<1)order.splice(i,1);save();draw()};return b};
+      const n=document.createElement('span'); n.textContent=l.qty;
+      q.append(step(l.qty>1?'One fewer':'Remove','−',-1),n,step('One more','+',1));
+      p.textContent=l.price?money(l.price*l.qty):'';
+      li.append(name,q,p); ul.append(li);
+    });
+    const c=count(), t=sum();
+    $('empty').hidden=c>0; $('total').hidden=!t; $('total').textContent='Total '+money(t)+', before any delivery';
+    $('bar').hidden=!c||barOff; $('barText').textContent=c+(c===1?' item':' items')+(t?', '+money(t):'');
+  }
+
+  // size and finish choices
+  document.querySelectorAll('.b-sizes').forEach(g=>g.addEventListener('click',e=>{
+    const b=e.target.closest('button'); if(!b) return;
+    const box=g.closest('[data-name]'), img=box.querySelector('img');
+    g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    box.dataset.opt=b.dataset.size; box.dataset.price=b.dataset.price;
+    box.querySelector('.b-price').textContent=money(+b.dataset.price);
+    const src=img.getAttribute('data-'+b.dataset.size); if(src) img.src=src;
+  }));
+  // add Calm Sanctuary to a diffuser
+  document.querySelectorAll('[data-bundle]').forEach(c=>c.querySelector('input').addEventListener('change',e=>{
+    c.dataset.opt=e.target.checked?'with Calm Sanctuary':''; c.dataset.price=+c.dataset.price+(e.target.checked?10:-10);
+    c.querySelector('.b-price').textContent=money(+c.dataset.price);
+  }));
+  document.querySelectorAll('[data-add]').forEach(b=>{const was=b.textContent;b.addEventListener('click',()=>{
+    const d=b.closest('[data-name]').dataset, l=order.find(x=>x.name===d.name&&x.opt===(d.opt||''));
+    l?l.qty++:order.push({name:d.name,opt:d.opt||'',price:+d.price||0,qty:1});
+    save();draw(); b.textContent='Added'; setTimeout(()=>b.textContent=was,1400);
+  })});
+  // hide the bar while the order itself is on screen
+  let barOff=false;
+  new IntersectionObserver(es=>{barOff=es[0].isIntersecting;draw()},{threshold:.1}).observe($('reserve'));
+  draw();
+
+  const form=$('reserveForm'), err=$('formError'), fail=t=>{err.textContent=t;err.hidden=false};
+  form.addEventListener('submit',async e=>{
+    e.preventDefault(); if(form.website.value) return; err.hidden=true;
+    if(!order.length) return fail('Your order is empty. Add something from the collection first.');
+    if(!form.elements.name.value.trim()) return fail('Please add your name.');
+    if(!/\S+@\S+\.\S+/.test(form.email.value)) return fail('Please check your email address.');
+    if(!form.consent.checked) return fail('Please tick the box so we can contact you about your order.');
+    const data=Object.fromEntries(new FormData(form)); delete data.website;
+    data.order=order.map(l=>l.qty+' x '+l.name+(l.opt?' ('+l.opt+')':'')+(l.price?' '+money(l.price*l.qty):'')).join('\n');
+    data.total=money(sum())+' before delivery'; data._subject='Bleu Boutique order'; data._template='table';
+    const btn=form.querySelector('[type=submit]'); btn.disabled=true; btn.textContent='Sending…';
+    try{
+      const r=await fetch('https://formsubmit.co/ajax/hello@belleandbeauaesthetic.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});
+      const j=await r.json(); if(!r.ok||String(j.success)!=='true') throw 0;
+      form.hidden=true; $('reserveStatus').hidden=false; order=[]; save(); draw();
+    }catch(x){fail("That didn't send. Please try again, or email your order to hello@belleandbeauaesthetic.com.")}
+    btn.disabled=false; btn.textContent='Send my order';
+  });
+}
+</script>
+<script src="footer.js?v=11"></script>
 </body>
 </html>
