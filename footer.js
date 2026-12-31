@@ -51,6 +51,7 @@
         <li><a href="academy.html">Academy Courses</a></li>
         <li><a href="academy.html#waitlist">Academy Waitlist</a></li>
         <li><a href="boutique.html">Boutique</a></li>
+        <li><a href="blog-new-year-same-you.html">Blog: New year, same you</a></li>
         <li><a href="glow.html" class="ft-gift">Free Glow Ritual Guide</a></li>
       </ul>
     </div>
