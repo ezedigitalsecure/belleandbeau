@@ -161,3 +161,17 @@ body .svc-hero .media{-webkit-mask-image:linear-gradient(90deg,transparent,#000 
 body .svc-hero .media:before{display:none}
 body .ch-all{padding-left:var(--g);padding-right:var(--g)}
 }
+@media(min-width:1000px){body .post{max-width:calc(840px + 12vw)}}
+@media(min-width:1800px){
+body .post{max-width:1400px;padding:90px 0 60px}
+body .post h1{font-size:84px}
+body .post p,body .post li{font-size:22px;line-height:1.75}
+body .post h2{font-size:50px}
+body .post .back,body .post .byline{font-size:15px}
+body .post .checks:not(:has(ul)){display:grid;grid-template-columns:1fr 1fr;column-gap:80px}
+body .post .checks>li{padding:34px 0}
+body .post .checks h2,body .post .checks h3{font-size:36px}
+body .post .checks h2 span,body .post .checks h3 span{font-size:15px}
+body .post .cta{padding:56px 60px}
+body .post .note{font-size:15px}
+}
