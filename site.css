@@ -116,13 +116,10 @@
 .big-run span:last-of-type{font-family:'DM Sans',sans-serif;font-weight:700;font-size:20px;text-decoration:underline;text-underline-offset:5px}
 .big-run i:after{content:'\2726';font-style:normal;font-size:14px}
 .big-run span:first-child+i{display:none}
-.big-pause{position:absolute;right:0;top:0;bottom:0;width:44px;border:0;background:#100d09;cursor:pointer;display:grid;place-items:center}
-.big-pause span{width:12px;height:14px;border:solid #f0cf80;border-width:0 4px}
-.big-soon.paused .big-pause span{width:0;height:0;border-width:8px 0 8px 13px;border-color:transparent transparent transparent #f0cf80}
-.big-soon a:focus-visible,.big-pause:focus-visible{outline:3px solid #fff;outline-offset:-4px}
+.big-soon a:focus-visible{outline:3px solid #fff;outline-offset:-4px}
 @media(hover:hover){.big-soon:hover .big-track{animation-play-state:paused}}
-.big-soon.paused .big-track,.big-soon.paused:before{animation-play-state:paused}
+.big-soon:focus-within .big-track{animation-play-state:paused}
 @keyframes big-move{to{transform:translateX(-25%)}}
 @keyframes big-shine{0%{background-position:-90% 0}70%,100%{background-position:190% 0}}
 @media(max-width:760px){.big-soon{height:62px}.big-run span{font-size:28px;padding:0 18px}.big-run span:first-child,.big-run span:last-of-type{font-size:16px}.big-run span:first-child{padding:10px 14px}.big-track{animation-duration:26s}}
-@media(prefers-reduced-motion:reduce){.big-track,.big-soon:before{animation:none}.big-pause{display:none}}
+@media(prefers-reduced-motion:reduce){.big-track,.big-soon:before{animation:none}}
