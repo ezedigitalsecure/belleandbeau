@@ -129,7 +129,8 @@
 body{--g:max(6vw,calc((100vw - 1680px)/2));--n:max(6vw,calc((100vw - 1240px)/2))}
 body .site-nav{padding-left:var(--g);padding-right:var(--g)}
 body .marquee-track{min-width:200vw;display:flex;justify-content:space-around}
-body .hero-copy{padding-left:var(--g)}
+/* the hero already has a 6vw side gap, so take it off: lines the headline up with the logo and keeps it clear of her arm */
+body .hero-copy{padding-left:calc(var(--g) - 6vw)}
 body .hero p{max-width:520px;font-size:17px}
 body .opatra-feature{padding-left:var(--g);padding-right:var(--g);background:radial-gradient(ellipse 28% 70% at 36% 50%,rgba(189,134,22,.28),transparent 70%),#16120f}
 body .opatra-feature p{font-size:17px}
