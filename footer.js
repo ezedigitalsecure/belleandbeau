@@ -36,7 +36,7 @@
       </div>
     </div>
     <div>
-      <h4>Studio</h4>
+      <h4 aria-level="2">Studio</h4>
       <ul>
         <li><a href="index.html#pricing">Treatments & Pricing</a></li>
         <li><a href="index.html#laser">Laser Hair Removal</a></li>
@@ -46,7 +46,7 @@
       </ul>
     </div>
     <div>
-      <h4>Learn & Shop</h4>
+      <h4 aria-level="2">Learn & Shop</h4>
       <ul>
         <li><a href="academy.html">Academy Courses</a></li>
         <li><a href="academy.html#waitlist">Academy Waitlist</a></li>
@@ -56,7 +56,7 @@
       </ul>
     </div>
     <div>
-      <h4>Professional</h4>
+      <h4 aria-level="2">Professional</h4>
       <ul>
         <li><a href="professional.html#equipment">Professional Equipment</a></li>
         <li><a href="professional.html#business">Business Support</a></li>
@@ -65,7 +65,7 @@
       </ul>
     </div>
     <div>
-      <h4>Find Us</h4>
+      <h4 aria-level="2">Find Us</h4>
       <ul>
         <li>The Hideaway<br>8 Phelps Parade, Calne</li>
         <li><a href="body-contouring-chester.html" class="ft-gift">Chester, coming spring 2027</a></li>
@@ -76,7 +76,7 @@
     </div>
   </div>
   <div class="ft-bottom">
-    <span>© ${new Date().getFullYear()} Belle & Beau Aesthetic Ltd (17402375) · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
+    <span>© ${new Date().getFullYear()} Belle & Beau Aesthetic Ltd (17402375) · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="accessibility.html">Accessibility</a></span>
     <span>Secured, designed &amp; hosted by <a href="https://ezedigital.co.uk" target="_blank" rel="noopener">Eze Digital</a></span>
   </div>
 </footer>`;
