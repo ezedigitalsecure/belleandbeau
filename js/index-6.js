@@ -1,0 +1,1 @@
+(function(){var im=document.querySelectorAll('.opatra-show img');if(im.length<2||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var i=0;setInterval(function(){im[i].classList.remove('on');i=(i+1)%im.length;im[i].classList.add('on');},3500);})();

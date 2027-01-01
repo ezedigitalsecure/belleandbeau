@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; frame-src 'none'; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'self' https://formsubmit.co/ajax/hello@belleandbeauaesthetic.com; form-action 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; upgrade-insecure-requests">
+<script src="js/guard.js?v=1"></script>
   <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="description" content="Business support for aesthetics practitioners and salons from Nicki King, with 28 years in business development: strategy, websites, social media and GDPR, plus professional equipment, from Belle &amp; Beau in Calne, Wiltshire.">
   <link rel="canonical" href="https://belleandbeauaesthetic.com/professional.html">
@@ -19,14 +20,12 @@
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need to be qualified to buy professional equipment?","acceptedAnswer":{"@type":"Answer","text":"Anyone can buy it, but to use it on clients your insurer will usually ask for an accredited qualification for each treatment. If you're not qualified yet, my CPD-accredited Academy courses train you on this exact equipment."}},{"@type":"Question","name":"How long does delivery take?","acceptedAnswer":{"@type":"Answer","text":"Machines and some tools are ordered to order rather than held in stock, so they don't arrive the next day. I'll confirm timings with you before you commit to anything."}},{"@type":"Question","name":"Can I have the sauna blanket with my own logo?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose your own colour, finish and embroidered logo for £125 on top of the £525 blanket. Bulk and multi-site orders are welcome; ask for a quote."}},{"@type":"Question","name":"Can I stock Belle & Beau products in my salon?","acceptedAnswer":{"@type":"Answer","text":"Yes. We're taking stockist enquiries now for January, once the Bleu Boutique body products finish their final safety checks."}},{"@type":"Question","name":"Do you only work with salons in Wiltshire?","acceptedAnswer":{"@type":"Answer","text":"Training takes place in Calne, or in-house at your salon for three or more practitioners. For business support, equipment and trade supplies, get in touch wherever you are and I'll let you know what's possible."}}]}</script>
   <title>Business Support &amp; Equipment for Aesthetics Practitioners | Belle &amp; Beau, Calne</title>
+  <link rel="stylesheet" href="fonts/fonts.css?v=1">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
   <meta name="theme-color" content="#c38e18">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Italiana&display=swap" rel="stylesheet">
   <style>
     :root{--ink:#100d09;--cream:#f3eee7;--paper:#faf8f4;--sand:#e8d6c4;--gold:#bd8616;--bronze:#806120;--line:rgba(16,13,9,.18);--serif:'Italiana',serif;--sans:'DM Sans',sans-serif}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;-webkit-font-smoothing:antialiased}
@@ -459,25 +458,7 @@
       </div>
     </section>
   </main>
-  <script>
-    const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12}):null;
-    document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('on'));
-    const sel=document.getElementById('pInterest');
-    document.querySelectorAll('.js-enquire').forEach(a=>a.addEventListener('click',()=>{const o=[...sel.options].find(o=>o.text===a.dataset.interest);if(o)sel.value=o.text;}));
-    const form=document.getElementById('proForm'),status=document.getElementById('proStatus'),err=document.getElementById('formError');
-    form.addEventListener('submit',e=>{
-      e.preventDefault();
-      if(form.website.value) return;
-      const ok=form.name.value.trim()&&/\S+@\S+\.\S+/.test(form.email.value)&&sel.value&&form.consent.checked;
-      if(!ok){err.hidden=false;return}
-      err.hidden=true;
-      const data=Object.fromEntries(new FormData(form));
-      data._subject='Professional enquiry: '+data.interest;
-      data._template='table';
-      fetch('https://formsubmit.co/ajax/hello@belleandbeauaesthetic.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
-        .finally(()=>{[...form.children].forEach(c=>{if(c!==status)c.style.display='none'});status.classList.add('show')});
-    });
-  </script>
+  <script src="js/professional.js?v=1"></script>
 <script src="footer.js?v=2027"></script>
 </body>
 </html>
